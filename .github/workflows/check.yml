@@ -3,7 +3,12 @@ name: Læge-check 3600
 on:
   schedule:
     - cron: "17 6 * * *"   # 06:17 UTC = 07:17 dansk vintertid / 08:17 sommertid
-  workflow_dispatch:        # giver en "Run workflow"-knap til manuel test
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send kun en test-push"
+        type: boolean
+        default: false
 
 permissions:
   contents: write           # nødvendigt for at committe state-filen
@@ -18,12 +23,20 @@ jobs:
         env:
           GIT_DEFAULT_HASH: sha256
 
+      - name: Test-push
+        if: ${{ inputs.test }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: bash laegeskift-check.sh test
+
       - name: Kør check
+        if: ${{ !inputs.test }}
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: bash laegeskift-check.sh
 
       - name: Gem state og hold repoet aktivt
+        if: ${{ !inputs.test }}
         run: |
           git config user.name "laegeskift-bot"
           git config user.email "laegeskift-bot@users.noreply.github.com"
