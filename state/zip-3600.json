@@ -1,0 +1,32 @@
+[
+  {
+    "ID": 711,
+    "Name": "Lægehuset Frederikssund",
+    "Address": "Lundevej 12,st",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 978,
+    "Name": "Lægerne Færgeparken",
+    "Address": "Færgeparken 20",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1145,
+    "Name": "Lægerne Langes Torv",
+    "Address": "Østergade 1 Y,1,-2",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1152,
+    "Name": "Lægerne Lundevej",
+    "Address": "Lundevej 12,1",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1939,
+    "Name": "Læge Rasmus Wæhrens",
+    "Address": "Kilde Alle 22",
+    "OpenForNewPatients": "Nej"
+  }
+]
