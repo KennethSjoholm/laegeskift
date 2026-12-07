@@ -1,9 +1,9 @@
-name: Læge-check 3600
+name: Læge-check
 
 on:
   schedule:
     - cron: "17 6 * * *"   # 06:17 UTC = 07:17 dansk vintertid / 08:17 sommertid
-  workflow_dispatch:
+  workflow_dispatch:        # "Run workflow"-knap til manuel kørsel og test
     inputs:
       test:
         description: "Send kun en test-push"
@@ -18,10 +18,11 @@ concurrency: laegeskift
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
         env:
-          GIT_DEFAULT_HASH: sha256
+          GIT_DEFAULT_HASH: sha256   # dit repo bruger SHA-256
 
       - name: Test-push
         if: ${{ inputs.test }}
@@ -33,6 +34,7 @@ jobs:
         if: ${{ !inputs.test }}
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ZIPS: ${{ vars.ZIPS }}
         run: bash laegeskift-check.sh
 
       - name: Gem state og hold repoet aktivt
@@ -49,4 +51,4 @@ jobs:
           if [ $(( $(date +%s) - last )) -gt $(( 30 * 86400 )) ]; then
             git commit --allow-empty -m "Keep-alive"
           fi
-          git push || true
+          git push
