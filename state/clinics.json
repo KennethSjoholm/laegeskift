@@ -1,0 +1,98 @@
+[
+  {
+    "ID": 1079,
+    "Name": "Lægerne i Slangerup",
+    "Address": "Brobæksgade 13",
+    "ZipCode": 3550,
+    "City": "Slangerup",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 711,
+    "Name": "Lægehuset Frederikssund",
+    "Address": "Lundevej 12,st",
+    "ZipCode": 3600,
+    "City": "Frederikssund",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 978,
+    "Name": "Lægerne Færgeparken",
+    "Address": "Færgeparken 20",
+    "ZipCode": 3600,
+    "City": "Frederikssund",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1145,
+    "Name": "Lægerne Langes Torv",
+    "Address": "Østergade 1 Y,1,-2",
+    "ZipCode": 3600,
+    "City": "Frederikssund",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1152,
+    "Name": "Lægerne Lundevej",
+    "Address": "Lundevej 12,1",
+    "ZipCode": 3600,
+    "City": "Frederikssund",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1939,
+    "Name": "Læge Rasmus Wæhrens",
+    "Address": "Kilde Alle 22",
+    "ZipCode": 3600,
+    "City": "Frederikssund",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 445,
+    "Name": "Jægerspris Lægecenter",
+    "Address": "Parkvej 3 A",
+    "ZipCode": 3630,
+    "City": "Jægerspris",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1045,
+    "Name": "Lægerne i Jyllinge",
+    "Address": "Jyllingecentret 1",
+    "ZipCode": 4040,
+    "City": "Jyllinge",
+    "OpenForNewPatients": "Nej"
+  },
+  {
+    "ID": 1729,
+    "Name": "Jyllinge Lægehus",
+    "Address": "Kirkebjergvej 2,st",
+    "ZipCode": 4040,
+    "City": "Jyllinge",
+    "OpenForNewPatients": "Ja"
+  },
+  {
+    "ID": 826,
+    "Name": "Lægehuset Valmuevej",
+    "Address": "Valmuevej 2",
+    "ZipCode": 4050,
+    "City": "Skibby",
+    "OpenForNewPatients": "Ja"
+  },
+  {
+    "ID": 1209,
+    "Name": "Lægerne på Birkevej",
+    "Address": "Birkevej 4 A",
+    "ZipCode": 4050,
+    "City": "Skibby",
+    "OpenForNewPatients": "Ja"
+  },
+  {
+    "ID": 1789,
+    "Name": "Skibby Lægehus",
+    "Address": "Røgerupvej 4",
+    "ZipCode": 4050,
+    "City": "Skibby",
+    "OpenForNewPatients": "Nej"
+  }
+]
