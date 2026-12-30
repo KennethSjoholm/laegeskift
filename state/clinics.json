@@ -29,7 +29,7 @@
     "Address": "Østergade 1 Y,1,-2",
     "ZipCode": 3600,
     "City": "Frederikssund",
-    "OpenForNewPatients": "Ja"
+    "OpenForNewPatients": "Nej"
   },
   {
     "ID": 1152,
@@ -45,7 +45,7 @@
     "Address": "Kilde Alle 22",
     "ZipCode": 3600,
     "City": "Frederikssund",
-    "OpenForNewPatients": "Nej"
+    "OpenForNewPatients": "Ja"
   },
   {
     "ID": 445,
